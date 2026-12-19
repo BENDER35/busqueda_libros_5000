@@ -1,3 +1,5 @@
-# Termux — BookFinder / Buscador de libros
-
-Lanzador Termux/Linux: `bash termux/busqueda-libros-5000.sh --install|--list|--run 1`. Detecta programas Python/Shell/Java del repo (ver PLATAFORMAS.md).
+# Versión Termux de busqueda_libros_5000
+```bash
+chmod +x busqueda_libros_5000.sh
+./termux/busqueda_libros_5000.sh.sh <comando> [args...]
+```
